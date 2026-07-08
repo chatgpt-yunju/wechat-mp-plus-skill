@@ -1,0 +1,68 @@
+<!--
+  微信公众号文章 HTML 模板
+  使用内联样式（公众号不支持外部 CSS 和 class 选择器）
+-->
+<section style="padding: 0; margin: 0;">
+
+  <p style="color: #888; font-size: 14px; line-height: 1.8; margin-bottom: 20px;">
+    在这里写文章导语，简短概括全文内容。
+  </p>
+
+  <!-- 章节标题 -->
+  <section style="margin-bottom: 30px;">
+    <h2 style="font-size: 20px; color: #1a1a1a; border-left: 4px solid #07c160; padding-left: 12px; margin-bottom: 16px;">
+      章节标题
+    </h2>
+    <p style="font-size: 16px; line-height: 1.9; color: #333; margin-bottom: 12px;">
+      正文段落。公众号文章使用内联样式，不支持外部 CSS。
+    </p>
+    <p style="font-size: 16px; line-height: 1.9; color: #333; margin-bottom: 12px;">
+      关键内容可以用 <strong style="color: #07c160;">绿色加粗</strong> 强调。
+    </p>
+  </section>
+
+  <!-- 代码块 -->
+  <section style="margin-bottom: 30px;">
+    <h2 style="font-size: 20px; color: #1a1a1a; border-left: 4px solid #07c160; padding-left: 12px; margin-bottom: 16px;">
+      代码示例
+    </h2>
+    <pre style="background: #1e1e1e; border-radius: 8px; padding: 16px; overflow-x: auto; margin-bottom: 12px;">
+<code style="color: #d4d4d4; font-size: 14px; line-height: 1.6; font-family: 'Courier New', monospace;">
+# 这里写代码
+print("Hello WeChat")
+</code>
+    </pre>
+  </section>
+
+  <!-- 表格 -->
+  <section style="margin-bottom: 30px;">
+    <h2 style="font-size: 20px; color: #1a1a1a; border-left: 4px solid #07c160; padding-left: 12px; margin-bottom: 16px;">
+      对比表格
+    </h2>
+    <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 14px;">
+      <thead>
+        <tr style="background: #f5f5f5;">
+          <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">项目</th>
+          <th style="padding: 10px; border: 1px solid #ddd; text-align: left;">说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: 10px; border: 1px solid #ddd;">第一行</td>
+          <td style="padding: 10px; border: 1px solid #ddd;">说明内容</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 提示框 -->
+  <section style="margin-bottom: 20px;">
+    <h2 style="font-size: 20px; color: #1a1a1a; border-left: 4px solid #07c160; padding-left: 12px; margin-bottom: 16px;">
+      注意事项
+    </h2>
+    <p style="font-size: 16px; line-height: 1.9; color: #333; margin-bottom: 10px; padding-left: 16px; border-left: 3px solid #ff9800;">
+      <strong>提示：</strong>用橙色左边框做提示框样式。
+    </p>
+  </section>
+
+</section>
